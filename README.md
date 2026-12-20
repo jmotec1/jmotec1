@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 🇧🇷 🌳
-I'm tecnology student in school of level higher "Anhanguera", and certified in Framework Laravel (PHP), by the profissional training school "Upside Trainings".
+I'm tecnology student in educational institution "Anhanguera", and certified in Framework Laravel (PHP), by the profissional training school "Upside Trainings".
 
 Skillset
 
